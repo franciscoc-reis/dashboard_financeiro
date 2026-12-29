@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sistema de gestão financeira pessoal">
+
+    <title>Meu Controle Financeiro</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">₿</span>
+                <h2>Meu Financeiro</h2>
+            </div>
+
+            <nav class="navigation">
+
+                <p class="menu-label">MENU PRINCIPAL</p>
+
+                <a href="#" class="nav-link active" data-page="Dashboard">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="#" class="nav-link" data-page="Receitas">
+                    <span>↗</span> Receitas
+                </a>
+
+                <a href="#" class="nav-link" data-page="Despesas">
+                    <span>↘</span> Despesas
+                </a>
+
+                <a href="#" class="nav-link" data-page="Cartões de crédito">
+                    <span>▣</span> Cartões de crédito
+                </a>
+
+                <a href="#" class="nav-link" data-page="Contas bancárias">
+                    <span>▤</span> Contas bancárias
+                </a>
+
+                <p class="menu-label">PLANEJAMENTO</p>
+
+                <a href="#" class="nav-link" data-page="Investimentos">
+                    <span>📈</span> Investimentos
+                </a>
+
+                <a href="#" class="nav-link" data-page="Metas financeiras">
+                    <span>◎</span> Metas financeiras
+                </a>
+
+                <a href="#" class="nav-link" data-page="Relatórios">
+                    <span>▥</span> Relatórios
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="nav-link" data-page="Configurações">
+                    <span>⚙</span> Configurações
+                </a>
+            </div>
+
+        </aside>
+        
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1 id="page-title">Dashboard</h1>
+                    <p>Bem-vindo ao seu controle financeiro.</p>
+                </div>
+
+                <div class="user-info">
+                    <div class="user-avatar">FC</div>
+                    <span>Meu perfil</span>
+                </div>
+
+            </header>
+
+            <section class="dashboard-content">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Visão geral</h2>
+                        <p>Acompanhe sua situação financeira.</p>
+                    </div>
+
+                    <span id="current-date" class="date-label"></span>
+                </div>
+
+                <div class="cards-grid">
+
+                    <article class="financial-card">
+                        <div class="card-header">
+                            <span>Saldo disponível</span>
+                            <span class="card-icon green">R$</span>
+                        </div>
+
+                        <h3>R$</h3>
+                        <p>Saldo das contas cadastradas</p>
+                    </article>
+
+                    <article class="financial-card">
+                        <div class="card-header">
+                            <span>Receitas do mês</span>
+                            <span class="card-icon blue">↗</span>
+                        </div>
+
+                        <h3>R$</h3>
+                        <p>Entradas financeiras</p>
+                    </article>
+
+                    <article class="financial-card">
+                        <div class="card-header">
+                            <span>Despesas do mês</span>
+                            <span class="card-icon red">↘</span>
+                        </div>
+
+                        <h3>R$</h3>
+                        <p>Saídas financeiras</p>
+                    </article>
+
+                    <article class="financial-card">
+                        <div class="card-header">
+                            <span>Investimentos</span>
+                            <span class="card-icon purple">↗</span>
+                        </div>
+
+                        <h3>R$</h3>
+                        <p>Patrimônio investido</p>
+                    </article>
+
+                </div>
+                
+                <div class="dashboard-grid">
+
+                    <section class="panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h2>Resumo financeiro</h2>
+                                <p>Movimentações do mês</p>
+                            </div>
+                        </div>
+
+                        <div class="summary-item">
+                            <span>Receitas</span>
+                            <strong class="text-green">R$</strong>
+                        </div>
+
+                        <div class="summary-item">
+                            <span>Despesas</span>
+                            <strong class="text-red">R$</strong>
+                        </div>
+
+                        <div class="summary-item total">
+                            <span>Resultado</span>
+                            <strong>R$</strong>
+                        </div>
+
+                    </section>
+
+                    <section class="panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h2>Próximas contas</h2>
+                                <p>Contas a vencer</p>
+                            </div>
+                        </div>
+
+                        <div class="bill-item">
+                            <div>
+                                <strong>Condomínio</strong>
+                                <small>Moradia</small>
+                            </div>
+                            <strong>R$</strong>
+                        </div>
+
+                        <div class="bill-item">
+                            <div>
+                                <strong>Energia</strong>
+                                <small>Moradia</small>
+                            </div>
+                            <strong>R$</strong>
+                        </div>
+
+                        <div class="bill-item">
+                            <div>
+                                <strong>Internet</strong>
+                                <small>Serviços</small>
+                            </div>
+                            <strong>R$</strong>
+                        </div>
+
+                    </section>
+
+                </div>
+                
+                <section class="panel transactions-panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h2>Últimas movimentações</h2>
+                            <p>Histórico financeiro</p>
+                        </div>
+
+                        <button class="secondary-button" id="view-all">
+                            Ver todas
+                        </button>
+                    </div>
+
+                    <div class="table-container">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>Descrição</th>
+                                    <th>Categoria</th>
+                                    <th>Data</th>
+                                    <th>Tipo</th>
+                                    <th>Valor</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Salário</td>
+                                    <td>Receita</td>
+                                    <td>05/12/2026</td>
+                                    <td class="text-green">Entrada</td>
+                                    <td class="text-green">+ R$</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Condomínio</td>
+                                    <td>Moradia</td>
+                                    <td>10/12/2026</td>
+                                    <td class="text-red">Saída</td>
+                                    <td class="text-red">- R$</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Energia</td>
+                                    <td>Moradia</td>
+                                    <td>12/12/2026</td>
+                                    <td class="text-red">Saída</td>
+                                    <td class="text-red">- R$</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+                <footer class="footer">
+                    Meu Controle Financeiro © 2026
+                    <span>Desenvolvido para gestão financeira pessoal.</span>
+                </footer>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
